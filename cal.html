@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="cal.css">
+</head>
+<body>
+  <main class="app" role="application" aria-label="Calculator">
+    <div class="topbar">
+      <div class="brand">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="4" stroke="currentColor" opacity=".6"></rect>
+          <path d="M7 8h10M7 12h10M7 16h6" stroke="currentColor" stroke-width="1.6" opacity=".9"/>
+        </svg>
+        <span>CalcX</span>
+      </div>
+      <span class="badge">HTML • CSS • JS</span>
+    </div>
+
+    <section class="display">
+      <div id="history" class="history" aria-live="polite"></div>
+      <div id="result" class="result" aria-live="polite">0</div>
+    </section>
+
+    <section class="keys" aria-label="Calculator keys">
+      <button class="key danger" data-act="clear" aria-label="Clear (AC)">AC</button>
+      <button class="key" data-act="back" aria-label="Delete last">⌫</button>
+      <button class="key" data-act="percent" aria-label="Percent">%</button>
+      <button class="key op" data-op="/" aria-label="Divide">÷</button>
+
+      <button class="key" data-num>7</button>
+      <button class="key" data-num>8</button>
+      <button class="key" data-num>9</button>
+      <button class="key op" data-op="*" aria-label="Multiply">×</button>
+
+      <button class="key" data-num>4</button>
+      <button class="key" data-num>5</button>
+      <button class="key" data-num>6</button>
+      <button class="key op" data-op="-" aria-label="Minus">−</button>
+
+      <button class="key" data-num>1</button>
+      <button class="key" data-num>2</button>
+      <button class="key" data-num>3</button>
+      <button class="key op" data-op="+" aria-label="Plus">+</button>
+
+      <button class="key" data-act="sign" aria-label="Toggle sign">±</button>
+      <button class="key" data-num>0</button>
+      <button class="key" data-act="dot" aria-label="Decimal">.</button>
+      <button class="key accent" data-act="equals" aria-label="Equals">=</button>
+    </section>
+  </main>
+
+  <script src="cal.js"></script>
+</body>
+</html>
